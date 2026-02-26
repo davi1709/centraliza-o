@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>centralização</title>
+
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Contêiner flexível */
+        .container {
+            display: flex;               /* Ativa o Flexbox */
+            justify-content: center;     /* Centraliza horizontalmente */
+            align-items: center;         /* Centraliza verticalmente */
+            min-height: 100vh;           /* Altura mínima para visualizar alinhamento vertical */
+            background-color: #f0f0f0;
+        }
+
+        /* Caixas */
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: steelblue;
+            margin: 10px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+     <div class="container">
+        <div class="box">Caixa 1</div>
+        <div class="box">Caixa 2</div>
+        <div class="box">Caixa 3</div>
+    </div>
+</body>
+</html>
